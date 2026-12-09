@@ -6,7 +6,7 @@ from rag import llm
 from rag.loader import chunk_pages, read_pages
 from rag.store import KnowledgeBase
 
-st.set_page_config(page_title="StudyBuddy", page_icon="📚", layout="wide")
+st.set_page_config(page_title="StudyBuddy", page_icon=📖"", layout="wide")
 
 
 def load_secret(name):
