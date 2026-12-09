@@ -132,12 +132,12 @@ with st.sidebar:
     st.divider()
     selected = st.multiselect("Search only in", sources, help="Leave empty to search every document.")
     top_k = st.slider("Passages to retrieve", 2, 10, 5)
-    mode = st.radio("Mode", ["💬 Chat", "📝 Quiz", "📄 Summary"])
-    if mode == "💬 Chat" and st.button("🧹 Clear chat"):
+    mode = st.radio("Mode", ["Chat", "Quiz", "Summary"])
+    if mode == "Chat" and st.button("Clear chat"):
         st.session_state.messages = []
 
 # --------------------------------------------------------------------- chat
-if mode == "💬 Chat":
+if mode == "Chat":
     st.header("Chat with your notes")
     for m in st.session_state.messages:
         with st.chat_message(m["role"]):
@@ -167,7 +167,7 @@ if mode == "💬 Chat":
         ]
 
 # --------------------------------------------------------------------- quiz
-elif mode == "📝 Quiz":
+elif mode == "Quiz":
     st.header("Practice quiz")
     topic = st.text_input("Topic (optional)", placeholder="e.g. deadlock, normalization, Newton's laws")
     n = st.slider("Number of questions", 3, 10, 5)
