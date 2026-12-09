@@ -89,7 +89,7 @@ def ready():
 
 # ------------------------------------------------------------------ sidebar
 with st.sidebar:
-    st.title("📚 StudyBuddy")
+    st.title("StudyBuddy")
     st.caption("Chat with your notes, quiz yourself, and get revision summaries.")
     quota_box = st.empty()
     if PUBLIC:
